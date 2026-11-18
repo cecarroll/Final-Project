@@ -71,9 +71,8 @@ public class Agent implements HasMenu{
         }
     }
     public String menu(){
-        Scanner input = new Scanner(System.in);
         System.out.printf("Agent Menu %n Choose a Menu Option: %n 0) make bid %n 1) check my valuation %n 2) skip turn %n");
-        String value = input.next(); 
+        String value = INPUT.next(); 
         return value;
     }
 

@@ -155,15 +155,13 @@ public class Game implements HasMenu{
         }
     }
     public String menu(){
-        Scanner input = new Scanner(System.in);
         System.out.printf("Game Menu %n Choose a Menu Option: %n 0) Take Turn %n 1) Check Bid Stats %n 2) Quit Game %n");
-        String value = input.next(); 
+        String value = INPUT.next(); 
         return value;
     }
     public String roundMenu(){
-        Scanner input = new Scanner(System.in);
         System.out.printf("Between-Rounds Menu %n Choose a Menu Option: %n 0) See A Round of Bids %n 1) Check Bid Stats %n 2) Quit Game %n");
-        String value = input.next(); 
+        String value = INPUT.next(); 
         return value;
     }
     
